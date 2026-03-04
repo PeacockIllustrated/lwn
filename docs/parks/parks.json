@@ -1,0 +1,92 @@
+{
+  "parks": [
+    {
+      "id": "herrington",
+      "display_name": "Herrington Country Park",
+      "centroid": { "lat": 54.8690, "lng": -1.5068 },
+      "heritage_note": "Herrington Colliery closed in 1986 after over 100 years of coal production. The land was landscaped in the 1990s and is now home to a lake, wetlands, and woodland — a complete transformation from industrial to natural.",
+      "phase": 1,
+      "sign_prefix": "hw"
+    },
+    {
+      "id": "hetton-lyons",
+      "display_name": "Hetton Lyons Country Park",
+      "centroid": { "lat": 54.8173, "lng": -1.4506 },
+      "heritage_note": "Hetton Lyons was the site of Lyons colliery and associated spoil heaps. Nature recovery has created a diverse wetland and grassland habitat from what was once an industrial wasteland.",
+      "phase": 2,
+      "sign_prefix": "hl"
+    },
+    {
+      "id": "penshaw",
+      "display_name": "Penshaw Monument",
+      "centroid": { "lat": 54.8731, "lng": -1.4831 },
+      "heritage_note": "The monument sits above former mining communities. The surrounding grassland now supports wildflowers and invertebrates, and the elevated position makes it a good spot for birds of prey.",
+      "phase": 2,
+      "sign_prefix": "pm"
+    },
+    {
+      "id": "victoria-park",
+      "display_name": "Victoria Park",
+      "centroid": { "lat": 54.8979, "lng": -1.5691 },
+      "heritage_note": "Sunderland's Victorian park, a green lung in the city. Mature trees and formal gardens support a surprising range of urban wildlife.",
+      "phase": 2,
+      "sign_prefix": "vp"
+    },
+    {
+      "id": "leazes-park",
+      "display_name": "Leazes Park",
+      "centroid": { "lat": 54.9728, "lng": -1.6137 },
+      "heritage_note": "One of Newcastle's oldest public parks, created in 1873. Its lake and mature woodland provide habitat for urban wildlife in the heart of the city.",
+      "phase": 2,
+      "sign_prefix": "lp"
+    },
+    {
+      "id": "houghton-cut",
+      "display_name": "Houghton Cut",
+      "centroid": { "lat": 54.8398, "lng": -1.4747 },
+      "heritage_note": "A railway cutting now converted to a nature corridor. Linear habitats like this are vital for wildlife movement between larger greenspaces.",
+      "phase": 2,
+      "sign_prefix": "hc"
+    },
+    {
+      "id": "seaham-hall",
+      "display_name": "Seaham Hall Beach",
+      "centroid": { "lat": 54.8387, "lng": -1.3241 },
+      "heritage_note": "Former colliery spoil was dumped on this beach for decades. Restoration work has revealed the natural beach underneath, and the coastline now supports seabirds and grey seals.",
+      "phase": 2,
+      "sign_prefix": "sh"
+    },
+    {
+      "id": "rainton-meadows",
+      "display_name": "Rainton Meadows",
+      "centroid": { "lat": 54.8212, "lng": -1.5003 },
+      "heritage_note": "Rainton Meadows was reclaimed from colliery land and is now one of Durham Wildlife Trust's flagship nature reserves. It supports nationally important populations of great crested newts and water voles.",
+      "phase": 2,
+      "sign_prefix": "rm"
+    },
+    {
+      "id": "moorsley",
+      "display_name": "Moorsley Banks",
+      "centroid": { "lat": 54.8261, "lng": -1.4591 },
+      "heritage_note": "Ancient semi-natural woodland on former colliery land. The mix of old woodland and regenerating scrub creates excellent habitat for woodland birds and small mammals.",
+      "phase": 2,
+      "sign_prefix": "mb"
+    },
+    {
+      "id": "davison",
+      "display_name": "Davison Park",
+      "centroid": { "lat": 54.9073, "lng": -1.5813 },
+      "heritage_note": "A community park in Washington, created on reclaimed industrial land. Popular with families and dog walkers, it provides an accessible green space in an urban setting.",
+      "phase": 2,
+      "sign_prefix": "dp"
+    },
+    {
+      "id": "silksworth",
+      "display_name": "Silksworth Lake",
+      "centroid": { "lat": 54.8821, "lng": -1.5267 },
+      "heritage_note": "Silksworth Colliery closed in 1971. The lake was created from the colliery pond and now supports waterfowl, including winter wildfowl from Scandinavia and Iceland.",
+      "phase": 2,
+      "sign_prefix": "sl"
+    }
+  ]
+}

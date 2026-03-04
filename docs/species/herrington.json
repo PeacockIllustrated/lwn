@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mute-swan",
+    "common_name": "Mute Swan",
+    "scientific_name": "Cygnus olor",
+    "habitat_type": ["wetland", "lake"],
+    "rarity": 1,
+    "description": "The mute swan is one of the UK's largest birds. It lives on lakes and rivers and is famous for its pure white feathers and graceful swimming. It may look gentle, but it will defend its nest fiercely.",
+    "fun_fact": "A group of swans is called a 'bevy' on water or a 'wedge' when flying.",
+    "parks": ["herrington", "hetton-lyons", "silksworth"]
+  },
+  {
+    "id": "grey-heron",
+    "common_name": "Grey Heron",
+    "scientific_name": "Ardea cinerea",
+    "habitat_type": ["wetland", "lake", "riverbank"],
+    "rarity": 1,
+    "description": "Grey herons stand perfectly still at the water's edge, waiting to catch fish with a lightning-fast stab of their beak. They are tall — almost a metre high — and fly with slow, deep wingbeats.",
+    "fun_fact": "Herons can eat fish nearly half their own body length by swallowing them whole.",
+    "parks": ["herrington", "hetton-lyons", "rainton-meadows", "silksworth"]
+  },
+  {
+    "id": "kingfisher",
+    "common_name": "Kingfisher",
+    "scientific_name": "Alcedo atthis",
+    "habitat_type": ["wetland", "riverbank"],
+    "rarity": 2,
+    "description": "The kingfisher is one of the most colourful birds in the UK. It dives into water at high speed to catch small fish. You are more likely to see a flash of electric blue than the bird itself.",
+    "fun_fact": "A kingfisher can spot a fish underwater while accounting for how light bends as it enters the water.",
+    "parks": ["herrington", "rainton-meadows"]
+  },
+  {
+    "id": "great-crested-newt",
+    "common_name": "Great Crested Newt",
+    "scientific_name": "Triturus cristatus",
+    "habitat_type": ["wetland", "pond"],
+    "rarity": 3,
+    "description": "This is the UK's largest newt and one of its most protected animals. Males grow a dramatic jagged crest along their back in spring. They spend the summer in grassland and return to ponds in winter.",
+    "fun_fact": "Great crested newts are sometimes called 'war newts' due to the male's fierce crest.",
+    "parks": ["herrington", "rainton-meadows"]
+  },
+  {
+    "id": "common-pipistrelle",
+    "common_name": "Common Pipistrelle Bat",
+    "scientific_name": "Pipistrellus pipistrellus",
+    "habitat_type": ["woodland", "wetland"],
+    "rarity": 2,
+    "description": "Britain's smallest and most common bat weighs about the same as a 2p coin. It emerges at dusk and hunts insects over water and along woodland edges using echolocation — a kind of natural sonar.",
+    "fun_fact": "One pipistrelle can eat 3,000 midges in a single night.",
+    "parks": ["herrington", "hetton-lyons", "penshaw", "rainton-meadows"]
+  },
+  {
+    "id": "roe-deer",
+    "common_name": "Roe Deer",
+    "scientific_name": "Capreolus capreolus",
+    "habitat_type": ["woodland"],
+    "rarity": 2,
+    "description": "Roe deer are Britain's most common wild deer. They are shy animals that hide in woodland during the day and venture out at dawn and dusk to feed. Males grow small, pointed antlers each year.",
+    "fun_fact": "Roe deer can delay a pregnancy for months, allowing fawns to be born at the best time of year.",
+    "parks": ["herrington", "penshaw", "moorsley"]
+  },
+  {
+    "id": "peregrine-falcon",
+    "common_name": "Peregrine Falcon",
+    "scientific_name": "Falco peregrinus",
+    "habitat_type": ["open-land", "woodland-edge"],
+    "rarity": 3,
+    "description": "The peregrine is the fastest animal on Earth. It hunts other birds by diving from great height at over 180 mph. Once rare due to pesticides, it is now recovering and occasionally spotted over the former coalfield.",
+    "fun_fact": "The peregrine's nostrils have small baffles to stop its lungs being damaged during high-speed dives.",
+    "parks": ["herrington", "penshaw"]
+  },
+  {
+    "id": "lapwing",
+    "common_name": "Lapwing",
+    "scientific_name": "Vanellus vanellus",
+    "habitat_type": ["grassland", "wetland"],
+    "rarity": 4,
+    "description": "The lapwing has a distinctive looping, tumbling flight and a wavering call that sounds like 'pee-wit'. It nests on the ground in open grassland. Numbers have fallen sharply and it is now on the Red List of concern.",
+    "fun_fact": "Lapwings pretend to have a broken wing to lure predators away from their nest.",
+    "parks": ["herrington", "rainton-meadows"]
+  },
+  {
+    "id": "water-vole",
+    "common_name": "Water Vole",
+    "scientific_name": "Arvicola amphibius",
+    "habitat_type": ["wetland", "riverbank"],
+    "rarity": 4,
+    "description": "Water voles are Britain's fastest declining mammal. They dig burrows in riverbanks and feed on waterside plants. Famous as 'Ratty' in Wind in the Willows, they are much rounder and friendlier-looking than rats.",
+    "fun_fact": "Water voles mark their territory with latrines — small piles of droppings — to signal to other voles.",
+    "parks": ["herrington", "rainton-meadows"]
+  },
+  {
+    "id": "common-frog",
+    "common_name": "Common Frog",
+    "scientific_name": "Rana temporaria",
+    "habitat_type": ["wetland", "pond", "grassland"],
+    "rarity": 1,
+    "description": "Britain's most familiar amphibian. Common frogs spend winter buried in mud and emerge in spring to breed. The male holds on to the female in ponds until she lays spawn — the jelly-like clumps we see in spring.",
+    "fun_fact": "Frogs breathe partly through their skin, absorbing oxygen directly from the water.",
+    "parks": ["herrington", "hetton-lyons", "rainton-meadows", "silksworth", "davison"]
+  },
+  {
+    "id": "brown-hare",
+    "common_name": "Brown Hare",
+    "scientific_name": "Lepus europaeus",
+    "habitat_type": ["grassland", "open-land"],
+    "rarity": 3,
+    "description": "Much larger than a rabbit, the brown hare has long black-tipped ears and can run at 40mph. In early spring, males and females can be seen 'boxing' — a courtship display that gave us the phrase 'mad as a March hare'.",
+    "fun_fact": "Hares do not burrow — they rest in a shallow depression called a 'form' in long grass.",
+    "parks": ["herrington", "penshaw", "moorsley"]
+  },
+  {
+    "id": "common-blue-butterfly",
+    "common_name": "Common Blue Butterfly",
+    "scientific_name": "Polyommatus icarus",
+    "habitat_type": ["grassland", "meadow"],
+    "rarity": 2,
+    "description": "The male common blue is a vivid sky-blue colour while the female is mostly brown with blue near her body. They flutter low over grassland, feeding on bird's-foot trefoil — a yellow wildflower that's key to their survival.",
+    "fun_fact": "Common blue caterpillars are tended by ants, which 'milk' them for a sweet secretion.",
+    "parks": ["herrington", "penshaw", "moorsley", "davison"]
+  }
+]
