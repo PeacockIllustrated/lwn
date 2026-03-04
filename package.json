@@ -1,0 +1,11 @@
+{
+  "name": "links-with-nature",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @lwn/web dev",
+    "build": "pnpm --filter @lwn/web build",
+    "lint": "pnpm --filter @lwn/web lint",
+    "typecheck": "pnpm -r typecheck",
+    "dev:dashboard": "pnpm --filter @lwn/dashboard dev"
+  }
+}
